@@ -1,0 +1,48 @@
+# Create .gitignore
+cat > .gitignore << 'EOF'
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+cityretail_venv/
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+data/cleaned/*.csv
+data/logs/*.log
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/logs/.gitkeep
+
+# Database dumps
+*.sql
+*_dump.sql
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI
+*.pbix
+EOF
